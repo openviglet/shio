@@ -47,9 +47,9 @@
   },
   "devDependencies": {
     "pixelmatch": "^8.0.0",
-    "playwright": "^1.65.0",
+    "playwright": "^1.66.1",
     "pngjs": "^7.0.0",
-    "rimraf": "^6.1.4"
+    "rimraf": "^6.1.5"
   },
   "license": "Apache-2.0",
   "author": {
