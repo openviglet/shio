@@ -44,7 +44,7 @@
     "@uiw/codemirror-theme-github": "^4.25.12",
     "@uiw/react-codemirror": "^4.25.12",
     "@viglet/viglet-design-system": "^2026.3.25",
-    "axios": "^1.21.0",
+    "axios": "^1.22.0",
     "date-fns": "^4.3.0",
     "graphiql": "^6.0.1",
     "graphql": "^17.1.0",
